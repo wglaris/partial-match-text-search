@@ -1,0 +1,39 @@
+
+Stage 1
+-------
+average line = 38.50 characters
+line   0:
+-> Software testing for a scheduling app.
+-> length =  38
+line   9:
+-> Timetable preparation and meeting notes.
+-> length =  40
+
+Stage 2
+-------
+line   0:
+-> Software testing for a scheduling app.
+-> score = 258
+line   9:
+-> Timetable preparation and meeting notes.
+-> score =   2
+
+Stage 3
+-------
+line   7:
+-> Software updates and release checks.
+-> score = 266
+line   0:
+-> Software testing for a scheduling app.
+-> score = 258
+line   4:
+-> Soft tissue rehabilitation study.
+-> score =  19
+line   5:
+-> Data visualisation for research experiments.
+-> score =  19
+line   1:
+-> Python scripts for cleaning research data.
+-> score =  18
+
+tadaa!

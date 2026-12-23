@@ -1,0 +1,10 @@
+Software testing for a scheduling app.
+Python scripts for cleaning research data.
+Customer support for product enquiries.
+SQL reports for weekly sales.
+Soft tissue rehabilitation study.
+Data visualisation for research experiments.
+Deployment notes for a small web service.
+Software updates and release checks.
+Database maintenance for an inventory tool.
+Timetable preparation and meeting notes.
